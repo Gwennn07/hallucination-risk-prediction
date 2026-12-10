@@ -1,7 +1,5 @@
 # Predicting Hallucination Risk Before an LLM Answers
 
-Final project for NLP (Fall 2026), Siqi Peng, Old Dominion University.
-
 Large language models often give confident wrong answers ("hallucinations") when evidence is weak, missing,
 or misleading. Most detectors work *after* generation and often need many sampled answers. This project asks
 whether the risk can be predicted *before* the model answers, from the question and the retrieved evidence,
